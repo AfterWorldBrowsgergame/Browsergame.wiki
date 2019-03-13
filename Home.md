@@ -6,4 +6,5 @@ Also fangen wir mal an:
 * Man soll sich registrieren, einloggen und ausloggen können
 * Eine kleine Profilseite, in welcher wir unseren Usernamen und ggf. unsere UserID (die UserID ist für uns Entwickler enorm wichtig!) einsehen können
 * Eine kleine Navigation über die Seite wollen wir natürlich auch haben ("Buttons" zum ausloggen, zur Profilübersicht, etc)
+* Ein kleines Grunddesign mittels HTML - wir werden dieses später noch mit CSS verschönern 
 ***
