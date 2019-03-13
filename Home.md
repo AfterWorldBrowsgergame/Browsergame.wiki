@@ -7,4 +7,6 @@ Also fangen wir mal an:
 * Eine kleine Profilseite, in welcher wir unseren Usernamen und ggf. unsere UserID (die UserID ist für uns Entwickler enorm wichtig!) einsehen können
 * Eine kleine Navigation über die Seite wollen wir natürlich auch haben ("Buttons" zum ausloggen, zur Profilübersicht, etc)
 * Ein kleines Grunddesign mittels HTML - wir werden dieses später noch mit CSS verschönern 
+
+Unserer ersten Datei, welche unsere Startseite sein wird, nennen wir **index.php**. Wir nennen sie so, da jeder Webserver automatisch im Root Verzeichnis eine Datei namens "**index**" sucht und ruft diese zuerst auf.
 ***
